@@ -32,7 +32,6 @@ body {
   border-radius: 10px;
 }
 
-/* Smooth canvas rendering */
 canvas {
   image-rendering: auto;
 }
