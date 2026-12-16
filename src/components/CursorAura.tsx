@@ -30,7 +30,6 @@ import {
 // progress: 0.90 → near-white    (UI)
 
 const AURA_COLORS = {
-  // inner glow (bright core)
   inner: [
     [0.00, 'rgba(251, 191,  36, 0.55)'],   // amber-400
     [0.25, 'rgba(253, 224,  71, 0.55)'],   // yellow-300
