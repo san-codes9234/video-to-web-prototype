@@ -14,7 +14,7 @@
  *  - z-index: 40                 → above canvas (z-10) and story text (z-20)
  */
 
-'use client'; // safe to include even in Vite/React projects
+'use client';
 
 import { useEffect, useRef } from 'react';
 import {
