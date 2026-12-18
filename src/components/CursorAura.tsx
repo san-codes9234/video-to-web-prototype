@@ -5,7 +5,7 @@
  * scroll progress to match the Goku transformation theme:
  *   0%  → Yellow  (Base / Super Saiyan)
  *   49% → Blue    (Super Saiyan Blue)
- *   89% → White   (Ultra Instinct)
+ *   89% → White   (Ultra Instinct))))
  *
  * Uses:
  *  - useMotionValue + useSpring  → ultra-smooth cursor tracking (zero jitter)
