@@ -38,7 +38,7 @@ const AURA_COLORS = {
     [1.00, 'rgba(255, 255, 255, 0.65)'],   // pure white
   ] as [number, string][],
 
-  // outer halo (diffused bloom)
+  // outer halo (diffu
   outer: [
     [0.00, 'rgba(245, 158,  11, 0.18)'],
     [0.25, 'rgba(250, 204,  21, 0.18)'],
