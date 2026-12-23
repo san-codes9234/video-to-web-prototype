@@ -12,7 +12,7 @@ function getFrameUrl(index: number): string {
   return `${FRAME_BASE}${padNum(index + 1)}.jpg`;
 }
 
-// DBZ Story sections mapped to Goku's transformations
+// DBZ Story sections mapped to Goku's 
 const STORY_SECTIONS = [
   {
     id: 'base',
