@@ -11,8 +11,6 @@ function padNum(n: number): string {
 function getFrameUrl(index: number): string {
   return `${FRAME_BASE}${padNum(index + 1)}.jpg`;
 }
-
-// DBZ Story sections 
 const STORY_SECTIONS = [
   {
     id: 'base',
