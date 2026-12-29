@@ -528,7 +528,7 @@ function StorySection({ section }: { section: Section }) {
   );
 }
 
-// ─── Scroll Hint ───────────────────────────────────────────────────────────────
+// ─── Scroll Hint ───────────────────────────────
 function ScrollHint({ visible, scrollProgress }: { visible: boolean; scrollProgress: ReturnType<typeof useScroll>['scrollYProgress'] }) {
   const opacity = useTransform(scrollProgress, [0, 0.06], [1, 0]);
   return (
