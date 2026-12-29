@@ -527,8 +527,6 @@ function StorySection({ section }: { section: Section }) {
     </motion.div>
   );
 }
-
-// ─── Scroll 
 function ScrollHint({ visible, scrollProgress }: { visible: boolean; scrollProgress: ReturnType<typeof useScroll>['scrollYProgress'] }) {
   const opacity = useTransform(scrollProgress, [0, 0.06], [1, 0]);
   return (
